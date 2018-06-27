@@ -6,8 +6,6 @@ additionally, we would like to propose other UI improvements.
 
 You can find an screenshot of the proposed UI below.
 
-*TODO: update screenshot*
-
 [[/images/services-manager-start-menu-button.png|Services Manager List 'Start' Combo-Box]]
 
 Let's explore the changes.
@@ -30,8 +28,6 @@ activation). So, that combo-box would have the following options:
 The option "On demand" only is shown when the service can be activated via socket. And also, the
 current enable mode for the selected service is pre-selected in the combo-box when changing between
 services in the list.
-
-[[/images/services-manager-start-menu-button.png|Services Manager List 'Start' Combo-Box]]
 
 #### Show Real Status
 
