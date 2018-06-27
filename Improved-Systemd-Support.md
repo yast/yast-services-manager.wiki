@@ -4,9 +4,14 @@ Nowadays, the services list is in need of some improvements and fixes. Perhaps, 
 problem is that it lacks of support for "On Demand" services (activated via sockets). But,
 additionally, we would like to propose other UI improvements.
 
-You can find an screenshot of the proposed UI below.
+Here is the currnet UI:
 
-[[/images/services-manager-start-menu-button-01.png|Services Manager List 'Start' Combo-Box]]
+[[/images/services-manager-current.png|Current Services Manager UI]]
+
+You can find an screenshot of the proposed UI below:
+
+[[/images/services-manager-proposed-gui-01.png|Services Manager UI Proposal]]
+[[/images/services-manager-proposed-tui-01.png|Services Manager UI Proposal 80x24 textmode]]
 
 Let's explore the changes.
 
