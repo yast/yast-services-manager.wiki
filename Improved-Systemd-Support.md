@@ -35,7 +35,7 @@ services in the list.
 
 #### Show Real Status
 
-The "Active" was designed in the pre-systemd area and it is too simplistic. Nowadays, systemd
+The "Active" was designed in the pre-systemd era and it is too simplistic. Nowadays, systemd
 services can be in different status beyond "active" and "inactive". So instead of mapping those
 values, we might consider showing the real status (like `active (exited)`).
 
