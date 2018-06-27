@@ -1,1 +1,1 @@
-This wiki section contains relevant information about [FATE#319427](https://fate.suse.com/319427) and [FATE#319428](https://fate.suse.com/319428) which should improve Systemd support (especially when it comes to sockets) among other improvements.
+### Enable services via socket
