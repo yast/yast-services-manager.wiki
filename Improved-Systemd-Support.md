@@ -6,7 +6,7 @@ additionally, we would like to propose other UI improvements.
 
 You can find an screenshot of the proposed UI below.
 
-[[/images/services-manager-start-menu-button.png|Services Manager List 'Start' Combo-Box]]
+[[/images/services-manager-start-menu-button-01.png|Services Manager List 'Start' Combo-Box]]
 
 Let's explore the changes.
 
