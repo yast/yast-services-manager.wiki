@@ -6,9 +6,10 @@ Currently, the Services Manager dialog allows to enable or disable a service by 
 
 The less aggressive change from UI point of view might be to replace the current "Enable/Disable" button for a combo-box with 2 or 3 options (depending on the selected service supports sockets activation). So, that combo-box would have the following options:
 
-Enable
-  - On boot
-  - On demand
-  - Manually
+- On Boot
+- On Demand
+- Manually
 
 The option "On demand" only is shown when the service can be activated via socket. And also, the current enable mode for the selected service is pre-selected in the combo-box when changing between services in the list.
+
+[[/images/services-manager-start-menu-button.png|Services Manager List 'Start' Combo-Box]]
