@@ -1,3 +1,3 @@
 Welcome to the yast-services-manager wiki!
 
-* [[Services Manager refinement]]
+* [[Improved Systemd Support]]
