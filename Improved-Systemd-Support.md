@@ -37,9 +37,7 @@ The option "On Demand" only is shown when the service can be activated via socke
 current enable mode for the selected service is pre-selected in the combo-box when changing between
 services in the list.
 
-See it in action:
-
-[![asciicast](https://asciinema.org/a/IoOR6k8iTeDk9h9KhiOJVRXBJ.png)](https://asciinema.org/a/IoOR6k8iTeDk9h9KhiOJVRXBJ)
+You can see it in action [in this screencast](https://asciinema.org/a/IoOR6k8iTeDk9h9KhiOJVRXBJ).
 
 #### Show Real Status
 
