@@ -1,8 +1,8 @@
 ### Improving the Services List
 
 Nowadays, the services list is in need of some improvements and fixes. Perhaps, the most important
-problem is that it lacks of support for "On Demand" services (activated via sockets). But,
-additionally, we would like to propose other UI improvements.
+problem is that it lacks of support for "On Demand" services (those services that can be activated
+via sockets). But, additionally, we would like to propose other UI improvements.
 
 Here is the currnet UI:
 
@@ -12,6 +12,9 @@ You can find an screenshot of the proposed UI below:
 
 [[/images/services-manager-proposed-gui-01.png|Services Manager UI Proposal]]
 [[/images/services-manager-proposed-tui-01.png|Services Manager UI Proposal 80x24 textmode]]
+
+Take into account that it is just a mockup and, although some parts are already working, others only
+contain some testing data (like the `Status` column).
 
 Let's explore the changes.
 
@@ -30,13 +33,17 @@ activation). So, that combo-box would have the following options:
 - On Demand
 - Manually
 
-The option "On demand" only is shown when the service can be activated via socket. And also, the
+The option "On Demand" only is shown when the service can be activated via socket. And also, the
 current enable mode for the selected service is pre-selected in the combo-box when changing between
 services in the list.
 
+See it in action:
+
+[![asciicast](https://asciinema.org/a/IoOR6k8iTeDk9h9KhiOJVRXBJ.png)](https://asciinema.org/a/IoOR6k8iTeDk9h9KhiOJVRXBJ)
+
 #### Show Real Status
 
-The "Active" was designed in the pre-systemd era and it is too simplistic. Nowadays, systemd
+The "Active" column was designed in the pre-systemd era and it is too simplistic. Nowadays, systemd
 services can be in different status beyond "active" and "inactive". So instead of mapping those
 values, we might consider showing the real status (like `active (exited)`).
 
@@ -53,21 +60,25 @@ A `Restart` button might be handy, although the user is able to push the Start/S
 #### Logs Viewer
 
 When some service fails to start/stop, it is useful to have access to service logs. Adding a "Show
-Logs" might be handy.
-
-*TODO: include a screenshot of the log viewer.*
+Logs" button might be handy.
 
 ### Socket Support in Specialized YaST Modules
-Currently there is three YaST modules that allow to configure service enablement/disablement that also have socket support. This means it should allow user to configure also start on demand. 
+Currently there are three YaST modules that allow to configure service enablement/disablement that
+also have socket support. This means it should allow user to configure the service to be started
+on demand.
 
 #### yast2-ftp-server
 Already adapted and working. Done as part of xinetd drop.
 
 #### yast2-isns
-Currently mention start on boot, but in fact inside enable socket, so it is more start on demand. To extend it to support all three options I expect it will need like 1 manday.
+Currently the module displays *start on boot* but, in fact, it simply enables the socket (so it is
+really like starting *on demand*). We would need more than 1 man/day to solve this problem.
 
 #### yast2-iscsi-client
-Currently mention start on boot, but inside do huge mixture of enablement for various services and sockets. Extending to support both on demand and on boot is quite risky here as it is not much clear what is dependencies between services and sockets and also what have to be really enabled or not ( I expect that ideally iscsi will use single service with dependencies ). I expect that it needs more intensive research about all that services and sockets for iscsi.
+Currently mention start on boot, but inside there is a mixture services and sockets. Extending this
+module to support both, on demand and on boot, is quite risky. Actually, dependencies between
+services are not clear at all (we expected that iSCSI would use a service which already defines its
+dependencies). We might need to do some additional research to clarify things a bit.
 
 ### AutoYaST Support
 
