@@ -78,6 +78,14 @@ module to support both, on demand and on boot, is quite risky. Actually, depende
 services are not clear at all (we expected that iSCSI would use a service which already defines its
 dependencies). We might need to do some additional research to clarify things a bit.
 
+#### Old widgets
+
+##### Old Service Status
+![snimek obrazovky_2018-07-03_09-19-24](https://user-images.githubusercontent.com/478871/42204997-82585820-7ea3-11e8-9023-1814383d2f1d.png)
+
+##### Old CWM AutoStart
+![snimek obrazovky_2018-07-03_09-24-29](https://user-images.githubusercontent.com/478871/42205010-8a11392e-7ea3-11e8-911e-bce87bd28f31.png)
+
 ### AutoYaST Support
 
 Currently, AutoYaST does not support services activation via sockets, so we might need to extend the
