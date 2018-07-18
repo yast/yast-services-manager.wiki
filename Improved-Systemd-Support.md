@@ -10,8 +10,8 @@ Here is the currnet UI:
 
 You can find an screenshot of the proposed UI below:
 
-[[/images/services-manager-proposed-gui-01.png|Services Manager UI Proposal]]
-[[/images/services-manager-proposed-tui-01.png|Services Manager UI Proposal 80x24 textmode]]
+[[/images/services-manager-proposed-gui-02.png|Services Manager UI Proposal]]
+[[/images/services-manager-proposed-tui-02.png|Services Manager UI Proposal 80x24 textmode]]
 
 Take into account that it is just a mockup and, although some parts are already working, others only
 contain some testing data (like the `Status` column).
