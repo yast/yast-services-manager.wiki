@@ -81,10 +81,18 @@ dependencies). We might need to do some additional research to clarify things a 
 #### Old widgets
 
 ##### Old Service Status
+
 ![snimek obrazovky_2018-07-03_09-19-24](https://user-images.githubusercontent.com/478871/42204997-82585820-7ea3-11e8-9023-1814383d2f1d.png)
 
 ##### Old CWM AutoStart
+
 ![snimek obrazovky_2018-07-03_09-24-29](https://user-images.githubusercontent.com/478871/42205010-8a11392e-7ea3-11e8-911e-bce87bd28f31.png)
+
+#### New widget
+
+![snimek obrazovky_2018-07-18_08-20-28](https://user-images.githubusercontent.com/478871/42863700-3dfbf8d6-8a64-11e8-8072-9932c8d68b8b.png)
+![snimek obrazovky_2018-07-18_08-28-26](https://user-images.githubusercontent.com/478871/42863782-87e5de08-8a64-11e8-98ad-578013086e84.png)
+![snimek obrazovky_2018-07-18_08-22-37](https://user-images.githubusercontent.com/478871/42863798-9b42cac4-8a64-11e8-8064-18b754b8eac8.png)
 
 ### AutoYaST Support
 
